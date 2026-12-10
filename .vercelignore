@@ -1,0 +1,6 @@
+docs
+design-backups
+*.log
+.env*
+.vercel
+README.md
